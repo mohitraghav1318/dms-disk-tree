@@ -1,0 +1,15 @@
+{
+    "id": "diskTree",
+    "name": "Disk Tree",
+    "description": "See what fills your disk, which folders are growing, and what you can delete, remove or move. Only reads sizes and never changes your files.",
+    "version": "0.1.0",
+    "author": "mohitraghav1318",
+    "type": "desktop",
+    "capabilities": ["desktop-widget"],
+    "component": "./DiskTree.qml",
+    "icon": "hard_drive",
+    "settings": "./DiskTreeSettings.qml",
+    "requires_dms": ">=2.2.0",
+    "requires": ["python3"],
+    "permissions": ["settings_read", "settings_write", "process"]
+}
