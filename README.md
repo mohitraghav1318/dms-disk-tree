@@ -2,6 +2,8 @@
 
 A desktop widget for [Dux Shell (DMS)](https://github.com/duxlabs-dev/dux-shell) that shows what fills your disk, which folders are growing, and what you can delete, remove or move to another drive.
 
+> **Early version (0.1.0).** The scanner is tested, but the widget has had little use on real desktops so far. Please open an issue if something looks wrong.
+
 **It only reads file sizes. It never deletes, moves or changes your files.** Its buttons open a folder or copy a command, and you decide what to run.
 
 ## What it shows
